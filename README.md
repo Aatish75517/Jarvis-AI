@@ -1,47 +1,46 @@
-🤖 Jarvis 2.0 – Voice Command Assistant
+## 🤖 Jarvis AI
 
-A simple Python-based voice assistant that performs basic computer tasks like opening apps, websites, and telling time or date — all through your voice commands.
+A simple Python voice assistant that performs basic computer tasks through voice commands — like opening apps, websites, telling time/date, and more.
 
-✨ Features
+## 🚀 Features
 
-🎙️ Voice-controlled system (uses your microphone)
+Open and control basic apps (Chrome, Notepad, Calculator, VS Code)
 
-🌐 Opens popular websites (Google, YouTube, Facebook, GitHub)
+Browse popular websites (Google, YouTube, Facebook, GitHub)
 
-🪟 Launches local applications (Chrome, Notepad, Calculator, VS Code)
+Tell current time and date
 
-🕒 Tells current time and date
+Take and save screenshots
 
-📸 Takes screenshots
+Shutdown or exit the assistant
 
-🔌 Basic shutdown/exit command
+## 🧠 Voice Commands
 
-🧠 Voice Commands List
-Command	Action
-open chrome	Opens Chrome browser
-open notepad	Opens Notepad
-open calculator	Opens Calculator
-open youtube	Opens YouTube
-open google	Opens Google
-open facebook	Opens Facebook
-what time is it	Tells current time
-what's the date	Tells today’s date
-take screenshot	Takes and saves a screenshot
-shutdown / exit / stop	Exits Jarvis
-🧩 Requirements
+open chrome
 
-Before running, install the following Python libraries:
+open notepad
 
-pip install speechrecognition pyttsx3 pyautogui
+open calculator
 
+open vs code
 
-You’ll also need:
+open youtube
 
-A working microphone
+open google
 
-Stable internet connection for speech recognition
+open facebook
 
-⚙️ How to Download & Run Locally
+open github
+
+what time is it
+
+what’s the date
+
+take screenshot
+
+shutdown / exit / stop / bye
+
+## 🖥️ How to Download & Run Locally
 
 Download the project
 
@@ -53,23 +52,22 @@ Extract the ZIP file to your computer
 
 Open the folder in your code editor (VS Code recommended)
 
-Run the script
+Install dependencies
+
+pip install speechrecognition pyttsx3 pyautogui
+
+
+Run the Python file
 
 python jarvis_2.0.py
 
 
-Speak your commands!
-Jarvis will listen and respond accordingly 🎧
+Speak your command and let Jarvis respond 🎤
 
-⚠️ Known Issues
+### ⚠️ Known Issues
 
-Sometimes microphone stays in “Listening…” mode due to background noise
+May stay on “Listening…” if background noise is high
 
-Voice recognition may delay due to weak internet
+Requires internet for speech recognition
 
-Shutdown command exits the AI, not your system
-
-📄 Note
-
-This is a basic version for learning and experimentation.
-Future upgrades may include wake-word detection (“Hey Jarvis”), emotion-based responses, and GUI support.
+Shutdown command only closes Jarvis (not the PC)
