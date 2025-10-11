@@ -8,8 +8,6 @@
   <i>Your personal AI assistant with voice commands</i>  
   <br><br>
   <img src="https://img.shields.io/badge/Built%20with-Python-blue?style=flat-square&logo=python" alt="Python"/>
-  <img src="https://img.shields.io/github/stars/Aatish75517/Jarvis-AI?style=flat-square" alt="Stars"/>
-  <img src="https://img.shields.io/github/forks/Aatish75517/Jarvis-AI?style=flat-square" alt="Forks"/>
 </p>
 
 ---
@@ -69,5 +67,6 @@ Smart home command support
 1. **Clone this repository**
    ```bash
    git clone https://github.com/Aatish75517/Jarvis-AI.git
+
 
 
