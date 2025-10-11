@@ -32,7 +32,7 @@ It can perform simple computer tasks, answer your questions, and assist in daily
 ## 🚀 Installation & Setup
 1. **Clone this repository**
    ```bash
-   git clone https://github.com/Aatish75517/Jarvis-AI.git
+    https://github.com/Aatish75517/Jarvis-AI.git
 2. **Navigate into the project**
    ```bash
    cd Jarvis-AI
@@ -69,4 +69,5 @@ Smart home command support
 1. **Clone this repository**
    ```bash
    git clone https://github.com/Aatish75517/Jarvis-AI.git
+
 
