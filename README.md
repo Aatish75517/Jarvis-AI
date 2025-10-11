@@ -8,7 +8,6 @@
   <i>Your personal AI assistant with voice commands</i>  
   <br><br>
   <img src="https://img.shields.io/badge/Built%20with-Python-blue?style=flat-square&logo=python" alt="Python"/>
-  <img src="https://img.shields.io/badge/Framework-Streamlit%20%7C%20SpeechRecognition-purple?style=flat-square" alt="Framework"/>
   <img src="https://img.shields.io/github/stars/Aatish75517/Jarvis-AI?style=flat-square" alt="Stars"/>
   <img src="https://img.shields.io/github/forks/Aatish75517/Jarvis-AI?style=flat-square" alt="Forks"/>
 </p>
@@ -52,9 +51,7 @@ It can perform simple computer tasks, answer your questions, and assist in daily
 🔊 pyttsx3
 
 🧠 OpenAI / APIs (optional for chatbot mode)
-
-🖼️ Screenshot
-<p align="center"> <img src="https://i.imgur.com/nFjM2Gc.png" width="80%" alt="Jarvis AI Screenshot"/> </p>
+=
 🧠 Future Updates
 
 Integration with ChatGPT API
@@ -64,7 +61,7 @@ GUI dashboard for better control
 Smart home command support
 
 📫 Connect With Me
-<p align="center"> <a href="https://github.com/Aatish75517"><img src="https://img.shields.io/badge/GitHub-Aatish75517-blueviolet?style=for-the-badge&logo=github" /></a> <a href="#"><img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" /></a> </p>
+<p align="center"> <a href="https://github.com/Aatish75517"><img src="https://img.shields.io/badge/GitHub-Aatish75517-blueviolet?style=for-the-badge&logo=github" /></a> <a href="https://www.facebook.com/AatishAakash"><img src="https://img.shields.io/badge/Facebook-Aatish%20Aakash-blue?style=for-the-badge&logo=facebook" /></a> <a href="https://www.instagram.com/aatish_cr7"><img src="https://img.shields.io/badge/Instagram-%40aatish__cr7-E4405F?style=for-the-badge&logo=instagram" /></a> <a href="#"><img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" /></a> </p>
 <p align="center"> <b>Made with 💙 by <a href="https://github.com/Aatish75517">Aatish Aakash</a></b> </p> ```
 
    
@@ -72,3 +69,4 @@ Smart home command support
 1. **Clone this repository**
    ```bash
    git clone https://github.com/Aatish75517/Jarvis-AI.git
+
